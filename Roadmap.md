@@ -6,7 +6,7 @@ IMPORTANT NOTE: We want to emphasize that computer-based lessons are not a repla
 2. [Audio](#audio)
 3. [Images](#images)
 3. [Articles](#articles)
-4. Future Tasks
+4. [Future Tasks](#future-tasks)
     - [Quizzes](#quizzes)
     - [Lessons](#lessons)
 
@@ -58,7 +58,7 @@ For example, we want articles on (incomplete list):
 	* Animals
 	* Places (with their Paiute names)
 
-## Lower priority tasks
+## Future Tasks
 These tasks will be deferred until the [Database](#database) task is complete.
 
 ### Word Lists
